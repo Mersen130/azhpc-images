@@ -31,28 +31,28 @@ if [[ $DISTRIBUTION == "azurelinux3.0" ]]; then
                     librdmacm-utils \
                     rdma-core \
                     rdma-core-devel \
-                    mlnx-ofa_kernel.x86_64 \
-                    mlnx-ofa_kernel-modules.x86_64 \
-                    mlnx-ofa_kernel-devel.x86_64 \
-                    mlnx-ofa_kernel-source.x86_64 \
-                    mft_kernel.x86_64 \
+                    mlnx-ofa_kernel \
+                    mlnx-ofa_kernel-modules \
+                    mlnx-ofa_kernel-devel \
+                    mlnx-ofa_kernel-source \
+                    mft_kernel \
                     mstflint \
-                    fwctl.x86_64 \
+                    fwctl \
                     ibacm \
                     ibarr \
                     ibsim \
-                    iser.x86_64 \
-                    isert.x86_64 \
-                    knem.x86_64 \
-                    knem-modules.x86_64 \
+                    iser \
+                    isert \
+                    knem \
+                    knem-modules \
                     perftest \
-                    libxpmem.x86_64 \
-                    libxpmem-devel.x86_64 \
+                    libxpmem \
+                    libxpmem-devel \
                     mlnx-ethtool \
                     mlnx-iproute2 \
-                    mlnx-nfsrdma.x86_64 \
+                    mlnx-nfsrdma \
                     multiperf \
-                    srp.x86_64 \
+                    srp \
                     srp_daemon \
                     ucx \
                     ucx-cma \
@@ -62,8 +62,8 @@ if [[ $DISTRIBUTION == "azurelinux3.0" ]]; then
                     ucx-rdmacm \
                     ucx-static \
                     ucx-knem \
-                    xpmem.x86_64 \
-                    xpmem-modules.x86_64 \
+                    xpmem \
+                    xpmem-modules \
                     ucx-xpmem \
                     libunwind \
                     libunwind-devel
